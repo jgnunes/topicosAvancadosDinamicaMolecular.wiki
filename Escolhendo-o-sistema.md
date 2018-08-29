@@ -1,0 +1,1 @@
+O sistema escolhido para realizar os cálculos de QM-MM foi a proteína Glutationa-S-transferase (GST) em complexo com a droga anticâncer Clorambucila. Na natureza, as enzimas GST tem função de inativar compostos exógenos e, não raro, células cancerígenas superexpressam essa enzima para combater a droga. Daí vem o interesse em estudar este complexo. 
